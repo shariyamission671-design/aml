@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookings · Admin · AML</title>
+<meta name="description" content="Healthy body, healthy mind, healthy life. Coaching and a demo book from AML.">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+<div class="admin-shell">
+  <aside class="admin-aside">
+    <a href="../../index.html" class="display" style="font-size:1.875rem">AML</a>
+    <p class="mt-1 text-xs faint" style="letter-spacing:0.16em;text-transform:uppercase">Preview console</p>
+    <nav class="admin-nav" aria-label="Admin">
+      <a href="../../admin/index.html" data-active="false">Overview</a>
+      <a href="../../admin/bookings/index.html" data-active="true">Bookings</a>
+      <a href="../../admin/articles/index.html" data-active="false">Articles</a>
+      <a href="../../admin/testimonials/index.html" data-active="false">Testimonials</a>
+    </nav>
+  </aside>
+  <div class="admin-main">
+
+    <h1 class="display t-6xl">Bookings</h1>
+    <p class="mt-3 measure-lg text-sm muted">This static build has no server. Requests are saved in this browser's local storage, so the admin preview only shows what was submitted from this browser.</p>
+    <p class="mt-8 empty-box text-sm muted" data-admin-empty hidden>No requests yet. Submit the public checkout to see one here.</p>
+    <ul class="mt-8 rows admin-list" data-admin-bookings></ul>
+  </div>
+</div>
+<script type="application/json" id="services-data">[{"id":"one-to-one","name":"One-to-one coaching","durationMinutes":60,"suitedFor":"Young professionals, athletes, and anyone who already knows the goal and keeps missing the follow-through."},{"id":"executive","name":"Executive advisory","durationMinutes":75,"suitedFor":"Founders, executives, and people carrying a team who need a direct outside account."},{"id":"speaking","name":"Speaking and workshops","durationMinutes":90,"suitedFor":"Companies, sporting groups, and events that want the framework, not a keynote about the coach."}]</script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

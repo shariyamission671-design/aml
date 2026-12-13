@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book · AML</title>
+<meta name="description" content="Healthy body, healthy mind, healthy life. Coaching and a demo book from AML.">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<a href="#content" class="skip-link">Skip to content</a>
+<header class="site-header" data-header>
+  <div class="wrap header-inner">
+    <a href="../index.html" class="display brand" aria-label="AML home">AML</a>
+    <nav class="nav-desktop" aria-label="Main">
+        <a class="nav-link" href="../dda/index.html" data-active="false">Framework</a>
+        <a class="nav-link" href="../coaching/index.html" data-active="false">Coaching</a>
+        <a class="nav-link" href="../book/index.html" data-active="false">The book</a>
+        <a class="nav-link" href="../blog/index.html" data-active="false">Journal</a>
+        <a class="nav-link" href="../about/index.html" data-active="false">About</a>
+    </nav>
+    <div class="header-actions">
+      <a href="../booking/index.html" class="btn btn-do header-book">Book a session <span aria-hidden="true">&rarr;</span></a>
+      <button type="button" class="btn btn-ghost menu-toggle" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle>Menu</button>
+    </div>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+    <div class="mobile-nav-list">
+        <a class="display" href="../dda/index.html">Framework</a>
+        <a class="display" href="../coaching/index.html">Coaching</a>
+        <a class="display" href="../book/index.html">The book</a>
+        <a class="display" href="../blog/index.html">Journal</a>
+        <a class="display" href="../about/index.html">About</a>
+        <a href="../booking/index.html" class="btn btn-do">Book a session</a>
+    </div>
+  </nav>
+  <div class="dda-stripe"></div>
+</header>
+<main id="content">
+<div class="page-enter">
+
+<div class="wrap page checkout">
+  <div>
+    <p class="eyebrow">Checkout</p>
+    <h1 class="display mt-3 checkout-title">No account required.</h1>
+    <p class="mt-4 text-sm muted">Three steps: what you want, the details needed to confirm it, then Stripe or PayPal. Confirm stays disabled until a method is chosen.</p>
+  </div>
+  <div>
+    <div class="booking-success step-in" role="status" data-booking-success hidden>
+      <p class="text-xs c-decide" style="letter-spacing:0.18em;text-transform:uppercase">Request received</p>
+      <h2 class="display mt-3" data-reference>Reference</h2>
+      <p class="mt-4 measure text-sm muted">No card was charged. Stripe and PayPal are not connected yet. The request is saved in this browser so the admin preview can list it.</p>
+    </div>
+
+    <form class="booking-form" data-booking novalidate>
+      <ol class="steps">
+        <li data-step-label>01 What</li>
+        <li data-step-label>02 Details</li>
+        <li data-step-label>03 Payment</li>
+      </ol>
+
+      <fieldset class="step-panel step-in" data-step="0">
+        <legend class="display">What do you need?</legend>
+        <button type="button" class="choice" data-intent="coaching" aria-pressed="true">
+          <span class="choice-title">A coaching session</span>
+          <span class="choice-body">Guest booking. No account. The fee is not shown here.</span>
+        </button>
+        <button type="button" class="choice" data-intent="book" aria-pressed="false">
+          <span class="choice-title">The book</span>
+          <span class="choice-body">The Ordinary Week — a demo title carrying Do, Decide, Account.</span>
+        </button>
+        <div class="service-choices" data-only="coaching">
+          <button type="button" class="service-choice" data-service="one-to-one" aria-pressed="true">
+            <span class="choice-title">One-to-one coaching</span>
+            <span class="choice-body">60 minutes · Young professionals, athletes, and anyone who already knows the goal and keeps missing the follow-through.</span>
+          </button>
+          <button type="button" class="service-choice" data-service="executive" aria-pressed="false">
+            <span class="choice-title">Executive advisory</span>
+            <span class="choice-body">75 minutes · Founders, executives, and people carrying a team who need a direct outside account.</span>
+          </button>
+          <button type="button" class="service-choice" data-service="speaking" aria-pressed="false">
+            <span class="choice-title">Speaking and workshops</span>
+            <span class="choice-body">90 minutes · Companies, sporting groups, and events that want the framework, not a keynote about the coach.</span>
+          </button>
+        </div>
+        <label class="field narrow mt-2" data-only="book" hidden>
+          Quantity
+          <input type="number" name="quantity" min="1" max="10" value="1" class="input">
+        </label>
+      </fieldset>
+
+      <fieldset class="step-panel details" data-step="1" hidden>
+        <legend class="display">Your details</legend>
+        <p class="text-sm muted" data-summary></p>
+        <label class="field">Full name
+          <input name="fullName" required class="input" autocomplete="name">
+        </label>
+        <label class="field">Email
+          <input type="email" name="email" required class="input" autocomplete="email">
+        </label>
+        <label class="field">Phone
+          <input type="tel" name="phone" class="input" autocomplete="tel">
+        </label>
+        <label class="field" data-only="coaching">Preferred date
+          <input type="date" name="preferredDate" class="input">
+        </label>
+        <label class="field">Note, optional
+          <textarea name="note" rows="4" class="input"></textarea>
+        </label>
+      </fieldset>
+
+      <fieldset class="step-panel" data-step="2" hidden>
+        <legend class="display">Payment method</legend>
+        <p class="text-sm muted">Confirm stays off until you choose Stripe or PayPal. This preview does not charge anything.</p>
+        <button type="button" class="choice" data-payment="stripe" aria-pressed="false">
+          <span class="choice-title">Stripe</span>
+          <span class="choice-body">Card payment, once the live key is connected.</span>
+        </button>
+        <button type="button" class="choice" data-payment="paypal" aria-pressed="false">
+          <span class="choice-title">PayPal</span>
+          <span class="choice-body">Second provider. Same checkout, not a second form.</span>
+        </button>
+      </fieldset>
+
+      <p class="text-sm c-do" role="alert" data-error hidden></p>
+
+      <div class="btn-row">
+        <button type="button" class="btn-plain" data-back hidden>Back</button>
+        <button type="button" class="btn-solid on-ink" data-next>Continue</button>
+        <button type="submit" class="btn-solid bg-do" data-submit hidden disabled>Confirm and pay</button>
+      </div>
+    </form>
+  </div>
+</div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="kicker">AML</p>
+      <p class="mt-4 measure-sm text-sm muted" style="line-height:1.75rem">Coaching for body, mind, and life — and a demo book, The Ordinary Week. A story you can see from the first screen.</p>
+    </div>
+    <div>
+      <p class="kicker">Visit</p>
+      <ul class="footer-list">
+        <li><a class="nav-link" href="../contact/index.html">Contact</a></li>
+        <li><a class="nav-link" href="../booking/index.html">Book without an account</a></li>
+        <li><a class="nav-link" href="../blog/index.html">Journal</a></li>
+        <li><a class="nav-link" href="../stories/index.html">Stories</a></li>
+        <li><a class="nav-link" href="../faq/index.html">Questions</a></li>
+        <li><a class="nav-link" href="../dda/index.html">The framework</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="kicker">Legal</p>
+      <ul class="legal-grid">
+          <li><a href="../legal/privacy/index.html">Privacy Policy</a></li>
+          <li><a href="../legal/terms/index.html">Terms and Conditions</a></li>
+          <li><a href="../legal/cookies/index.html">Cookie Policy</a></li>
+          <li><a href="../legal/booking-terms/index.html">Booking Terms</a></li>
+          <li><a href="../legal/refunds/index.html">Refund Policy</a></li>
+          <li><a href="../legal/disclaimer/index.html">Disclaimer</a></li>
+          <li><a href="../legal/copyright/index.html">Copyright</a></li>
+          <li><a href="../legal/accessibility/index.html">Accessibility Statement</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="display footer-watermark" aria-hidden="true">Do. Decide. Account.</p>
+</footer>
+<script type="application/json" id="services-data">[{"id":"one-to-one","name":"One-to-one coaching","durationMinutes":60,"suitedFor":"Young professionals, athletes, and anyone who already knows the goal and keeps missing the follow-through."},{"id":"executive","name":"Executive advisory","durationMinutes":75,"suitedFor":"Founders, executives, and people carrying a team who need a direct outside account."},{"id":"speaking","name":"Speaking and workshops","durationMinutes":90,"suitedFor":"Companies, sporting groups, and events that want the framework, not a keynote about the coach."}]</script>
+<script src="../js/main.js"></script>
+</body>
+</html>
